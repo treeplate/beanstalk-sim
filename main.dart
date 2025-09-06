@@ -1,0 +1,31 @@
+import 'all.dart';
+import 'test.dart';
+void main() {
+	test();
+  BeanStalk stalk = BeanStalk(BlackBean());
+  BeanStalk stalk2 = BeanStalk(SpecialBean());
+  stalk.grow();
+  stalk2.grow();
+  print("$stalk\nvs");
+  print("$stalk2\n");
+  stalk.grow();
+  stalk2.grow();
+  print("$stalk\nvs");
+  print("$stalk2\n");
+  stalk.grow();
+  stalk2.grow();
+  print("$stalk\nvs");
+  print("$stalk2\n");
+  stalk.grow();
+  stalk2.grow();
+  print("$stalk\nvs");
+  print("$stalk2\n");
+  stalk.grow();
+  stalk2.grow();
+  print("$stalk\nvs");
+  print("$stalk2\n");
+  stalk.grow();
+  stalk2.grow();
+  print("$stalk\nvs");
+  print("$stalk2\n");
+}
